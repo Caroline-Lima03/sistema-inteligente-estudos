@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>Acesse sua conta</h2>
+        <!--action="/login-pos" - para onde vai enviar quando as pessoas colocarem o login corretamente-->
+        <form method="POST">
+            <div class="input-group">
+                <label for="iemail">E-mail</label>
+                <input type="email" id="iemail" name="email" placeholder="exemplo@email.com" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="ipassword">Senha</label>
+                <input type="password" id="ipassword" name="password" placeholder="Digite sua senha" required>
+            </div>
+            
+            <div class="opcoes-linhas">
+                <div>
+                    <input type="checkbox" id="irelembrar" name="relembrar">
+                    <label for="irelembrar">Lembrar-me</label>
+                </div>
+                <a href="/recuperar-senha.html">Esqueceu a senha?</a>
+            </div>
+            
+            <button type="submit">Acessar</button>
+        </form>
+        
+        <div class="registro-link">
+            Não tem uma conta? <a href="/cadastro.php">Cadastre-se aqui</a>
+        </div>
+    </div>
+
+</body>
+</html>
