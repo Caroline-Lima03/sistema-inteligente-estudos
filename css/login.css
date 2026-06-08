@@ -26,7 +26,7 @@ body {
 
 h2 {
     text-align: center;
-    color:  #8657f3;
+    color:  #5b46e8;
     margin-bottom: 25px;
 }
 
@@ -74,14 +74,14 @@ input[type="password"]:focus {
 }
 
 .options-row a {
-    color:  #8657f3;
+    color:  #5b46e8;
     text-decoration: none;
 }
 
 button {
     width: 100%;
     padding: 12px;
-    background-color:  #8657f3;
+    background-color:  #5b46e8;
     color: white;
     border: none;
     border-radius: 5px;
@@ -94,7 +94,7 @@ button:hover {
     /* Mesmo valor de cor: No momento, passar o mouse no botão não altera a cor de fundo 
        dele porque o background-color do hover está idêntico ao original (#8657f3). 
        Para gerar um feedback de clique, o ideal seria escurecer ou clarear um pouco aqui. */
-    background-color: #8657f3;
+    background-color: #5b46e8;
 }
 
 .registro-link {
@@ -104,7 +104,7 @@ button:hover {
 }
 
 .registro-link a {
-    color: #8657f3;
+    color: #5b46e8;
     text-decoration: none;
     font-weight: bold;
 }

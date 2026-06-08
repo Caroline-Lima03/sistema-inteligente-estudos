@@ -58,7 +58,7 @@ body {
 
 h2 { 
     text-align: center; 
-    color: #7b49f1; 
+    color: #5b46e8; 
     margin-bottom: 25px; 
 } 
 
@@ -111,14 +111,14 @@ input[type="email"]:focus, input[type="password"]:focus {
 } 
 
 .opcoes-linhas a { 
-    color: #7b49f1; 
+    color: #5b46e8; 
     text-decoration: none; 
 } 
 
 button { 
     width: 100%; 
     padding: 12px; 
-    background-color: #7b49f1; 
+    background-color: #5b46e8; 
     color: white; 
     border: none; 
     border-radius: 5px; 
@@ -130,7 +130,7 @@ button {
 } 
 
 button:hover { 
-    background-color: #6233cf; 
+    background-color: #5b46e8; 
 } 
 
 .registro-link { 
@@ -140,7 +140,7 @@ button:hover {
 } 
 
 .registro-link a { 
-    color: #7b49f1; 
+    color: #5b46e8; 
     text-decoration: none; 
     font-weight: bold; 
 }

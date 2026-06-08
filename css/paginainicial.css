@@ -74,20 +74,20 @@ header {
     margin: 0 15px;
 } */
 
-nav a:hover {
+/* nav a:hover {
     color: #6366f1; 
-}
+} */
 
 .btn-login {
-    color: #6366f1;
+    color: #5b46e8;
     font-weight: 600;
     padding: 8px 18px;
-    border: 2px solid #6366f1;
+    border: 2px solid #5b46e8;
     border-radius: 6px;
 }
 
 .btn-login:hover {
-    background-color: #6366f1;
+    background-color: #5b46e8;
     color: #ffffff;
 }
 
@@ -104,7 +104,7 @@ nav a:hover {
     padding: 120px 20px 60px 20px; 
     /* radial-gradient: Cria um fundo esfumaçado em círculo. Começa com roxo 
        no canto superior direito e clareia em direção às outras extremidades. */
-    background: radial-gradient(circle at top right, #c8b6f3, #f8fafc);
+    background: radial-gradient(circle at top right, #aca4e0, #9c8adb);
 }
 
 .hero-content {
@@ -119,7 +119,7 @@ nav a:hover {
        aceite propriedades de bloco, como paddings internos e margins verticais. */
     display: inline-block;
     background-color: #d6c9f7; 
-    color: #4f46e5;
+    color: #5b46e8;
     padding: 6px 14px;
     border-radius: 20px;
     font-size: 13px;
